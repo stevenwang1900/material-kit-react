@@ -1,0 +1,30 @@
+# Dependencies
+*.pyc
+__pycache__/
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sqlite3
+
+# Testing
+.pytest_cache/
+.coverage
+
+# Production
+build/
+dist/
+*.egg-info/
